@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-culture-sports-events
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-culture-sports-events
+```
